@@ -1,0 +1,44 @@
+Prompts I used (Cursor)
+
+Short, clear prompts to build and fix this scraper. Token-efficient style: one ask per prompt, only needed context.
+
+--- Getting started ---
+
+0a. Create scraper script
+Create a Python script scraper.py that uses Playwright to scrape ekantipur.com. Scrape the entertainment section (top 5 articles: title, image, category, author) and cartoon of the day (title, image, author). Write results to output.json.
+
+0b. Project setup
+Set up the project: pyproject.toml or requirements for Playwright, and a simple way to run the scraper (e.g. python scraper.py or main.py).
+
+0c. Entertainment section
+Navigate to ekantipur.com/entertainment, wait for the page to load, then extract the first 5 article cards. For each card get: title (from h2/h3 link), image URL, category, author.
+
+0d. Cartoon of the day
+From the homepage, find and extract the cartoon of the day: title, author, and image URL. Handle scrolling if the cartoon is below the fold.
+
+0e. Output format
+Save all scraped data to output.json with structure: entertainment_news (array of articles), cartoon_of_the_day (object with title, image_url, author).
+
+--- Fixes and improvements ---
+
+1. Lazy-loaded images
+Images are lazy-loaded on ekantipur.com. Update the logic to safely read src, data-src, or data-path and return a single image URL. Briefly explain why the fix works.
+
+2. Images still null
+Image URLs are still coming back null. Fix the image extraction.
+
+3. DOM context for images
+Observed HTML: when loaded, img has src="https://assets-cdn-api.ekantipur.com/thumb.php?..."; when lazy, img has data-path="news/kantipur/2026/third-party/image.png". Use this to fix image extraction.
+
+4. Simplify to thumb.php
+Real thumbnails on this site use thumb.php. Simplify the image selector and URL logic so we only extract/return these thumbnail URLs.
+
+5. Replace image block
+Replace the entertainment-news image extraction block with: [paste the exact code you want].
+
+6. Fix null image using DOM path
+Entertainment image is null. DOM: image at article > div.image > figure > a > img; outer HTML has src="...thumb.php?...". Update the scraper so this image is selected and its URL is extracted.
+
+7. Scrape all 5 articles
+Only articles 1–3 are scraped. Ensure articles 4 and 5 are also scraped (e.g. scroll to load them before querying).
+
