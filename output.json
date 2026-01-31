@@ -1,0 +1,39 @@
+{
+  "entertainment_news": [
+    {
+      "title": "‘शिवांश’मा कैलाश खेरको आवाज",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/-2912026081317-1000x0.png&w=301&h=0",
+      "category": "Entertainment",
+      "author": "कान्तिपुर संवाददाता"
+    },
+    {
+      "title": "‘द ब्लू लाइट’को नयाँ गीत सार्वजनिक",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/screenshot-2026-01-29-103136-2912026081853-1000x0.png&w=301&h=0",
+      "category": "Entertainment",
+      "author": "कान्तिपुर संवाददाता"
+    },
+    {
+      "title": "बर्लिनालेको अन्तर्राष्ट्रिय जुरीमा मीन भाम",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2025/miscellaneous/min-bham-21112025101039-1000x0.jpg&w=301&h=0",
+      "category": "Entertainment",
+      "author": "कान्तिपुर संवाददाता"
+    },
+    {
+      "title": "‘बुकी’को गीतमा देबेन्द्र र रोशनी",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/screenshot-2026-01-27-152452-2812026123100-1000x0.png&w=301&h=0",
+      "category": "Entertainment",
+      "author": "कान्तिपुर संवाददाता"
+    },
+    {
+      "title": "शान्तिराम राईको एकल सांगीतिक कार्यक्रम सम्पन्न",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/f9392357-ed41-4e96-ac09-c0a71618625f-2712026100249-1000x0.jpg&w=301&h=0",
+      "category": "Entertainment",
+      "author": "कान्तिपुर संवाददाता"
+    }
+  ],
+  "cartoon_of_the_day": {
+    "title": "गजब छ बा!",
+    "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2022/third-party/gajab-chha-ba-821016-3012026032416-1000x0.jpg&w=301&h=0",
+    "author": "अविन"
+  }
+}
